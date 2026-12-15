@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福禄影院_影院在线选座购票_福禄影院影讯排期</title>
+<meta name="description" content="福禄影院官方站点，提供影讯排期、在线选座购票、激光巨幕厅介绍、会员权益与观影指南，多城门店实时排片，一键预约好座。">
+<meta name="keywords" content="福禄影院,影院在线选座购票,福禄影院影讯排期,激光巨幕厅,观影指南">
+<meta name="author" content="福禄影院">
+<meta property="og:type" content="website">
+<meta property="og:title" content="福禄影院_影院在线选座购票_福禄影院影讯排期">
+<meta property="og:description" content="福禄影院官方站点，影讯排期、在线选座购票、激光巨幕厅与会员权益一站查看。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3a68;
+  --brand-2:#2f6fb0;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e2;
+  --ink:#17202e;
+  --ink-2:#4a5568;
+  --ink-3:#7b8698;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --line:#dde3ee;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,32,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.35rem,3vw,1.85rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+ul{padding-left:1.15em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;flex:0 0 auto}
+.nav-toggle{margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer}
+.nav-toggle:hover{border-color:var(--brand-2)}
+.site-nav{flex-basis:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.site-nav a{display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem}
+.site-nav a:hover,.site-nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.site-nav a.active{color:var(--brand);background:#eef3fb}
+.header-cta{display:none}
+
+/* buttons */
+.btn{display:inline-block;padding:.6rem 1.15rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;background:var(--brand);color:#fff}
+.btn:hover{background:var(--brand-2);text-decoration:none;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(47,111,176,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--brand);box-shadow:none}
+.btn-accent{background:var(--accent);color:#2b1e05}
+.btn-accent:hover{background:#f0b453;color:#2b1e05}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#12253f 0%,#1f3a68 48%,#2f6fb0 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(232,163,61,.35),transparent 55%)}
+.hero-inner{position:relative;z-index:2;padding:3.4rem 0 3.6rem;display:grid;gap:2rem}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe6f5;max-width:56ch}
+.hero-tags{list-style:none;padding:0;margin:0 0 1.4rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-tags li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.25rem .8rem;font-size:.85rem;color:#eef4fb}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.hero-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem}
+.fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.85rem 1rem}
+.fact b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.fact span{font-size:.82rem;color:#cfdcee}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem;max-width:62ch}
+.section-head .kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);background:#eef3fb;border-radius:999px;padding:.2rem .7rem;margin-bottom:.7rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .16s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.35rem 0;width:12.5rem;background:transparent;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand)}
+.result-note{font-size:.88rem;color:var(--ink-3);margin:.2rem 0 1rem}
+
+/* movie grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(23,32,46,.13)}
+.card-media{position:relative;background:#0e1b2e;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(23,32,46,.82);color:#fff;font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px}
+.badge.hot{background:var(--accent);color:#2b1e05}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body .meta{font-size:.82rem;color:var(--ink-3);margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:.34rem;transition:all .16s ease;font-family:inherit}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#fdf0f2;border-color:#e2a0ab;color:#b23a52}
+.fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5c0d}
+.empty{display:none;padding:2rem 1rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* halls */
+.halls{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.hall{display:flex;flex-direction:column;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:#fff;transition:box-shadow .2s ease,transform .2s ease}
+.hall:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(23,32,46,.12)}
+.hall img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.hall-body{padding:1rem 1.1rem 1.2rem}
+.hall-body h3{margin:0 0 .35rem}
+.hall-body ul{margin:.5rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.hall-body li{margin-bottom:.28rem}
+
+/* guide articles */
+.articles{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.article{padding:1.15rem 1.2rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);transition:border-color .2s ease,transform .2s ease}
+.article:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.article h3{margin-bottom:.4rem}
+.article .date{font-size:.8rem;color:var(--ink-3);display:block;margin-bottom:.4rem}
+.article p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* stats strip */
+.strip{background:linear-gradient(120deg,#1f3a68,#2f6fb0);color:#fff;border-radius:var(--radius);padding:1.8rem 1.4rem;display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr);text-align:center}
+.strip div b{display:block;font-size:clamp(1.4rem,3.4vw,2rem);color:#fff}
+.strip div span{font-size:.85rem;color:#cfdcee}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:border-color .2s ease}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.98rem;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s ease}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem}
+
+/* membership */
+.member{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.plan:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(23,32,46,.12)}
+.plan.featured{border-color:var(--accent);background:linear-gradient(180deg,#fffdf8,#fff)}
+.plan .price{font-size:1.7rem;font-weight:800;color:var(--brand);margin:.2rem 0 .6rem}
+.plan .price small{font-size:.82rem;font-weight:600;color:var(--ink-3)}
+.plan ul{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.plan .btn{margin-top:auto;text-align:center}
+
+/* contact / cta */
+.cta-band{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem 1.4rem;display:grid;gap:1rem;align-items:center}
+.cta-band h2{margin:0}
+.cta-band p{color:var(--ink-2);margin:0}
+.cta-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#12253f;color:#c7d5e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c7d5e8}
+.site-footer a:hover{color:var(--accent)}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#93a5bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#17202e;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.24)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(16,26,42,.62);display:none;place-items:center;z-index:100;padding:1rem}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem 1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;animation:pop .22s ease}
+@keyframes pop{from{transform:translateY(10px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:0;background:#f1f4fa;color:var(--ink-2);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer}
+.modal-close:hover{background:var(--accent-soft);color:var(--brand)}
+.field{display:block;margin-bottom:.8rem}
+.field span{display:block;font-size:.85rem;font-weight:700;margin-bottom:.28rem;color:var(--ink-2)}
+.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-size:.92rem;font-family:inherit;color:var(--ink);outline:0}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,176,.16)}
+
+/* back to top */
+.to-top{position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,58,104,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* responsive */
+@media (min-width:600px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .halls{grid-template-columns:repeat(2,1fr)}
+  .articles{grid-template-columns:repeat(2,1fr)}
+  .hero-facts{grid-template-columns:repeat(4,1fr)}
+  .member{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:900px){
+  .nav-toggle{display:none}
+  .site-nav{flex-basis:auto;display:block;margin-left:auto}
+  .site-nav ul{flex-direction:row;gap:.15rem}
+  .site-nav a{padding:.5rem .8rem}
+  .header-cta{display:inline-block}
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding:4.4rem 0}
+  .hero-facts{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .halls{grid-template-columns:repeat(4,1fr)}
+  .strip{grid-template-columns:repeat(4,1fr);padding:2.2rem 1.6rem}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .cta-band{grid-template-columns:1.4fr auto;padding:2.2rem 2rem}
+  section{padding:3.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="福禄影院 首页">
+      <span class="logo-mark" aria-hidden="true">福</span>
+      <span>福禄影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">热映排期</a></li>
+        <li><a href="#halls">影厅技术</a></li>
+        <li><a href="#news">影讯资讯</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="btn header-cta" href="#hot">在线选座</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>福禄影院：在线选座购票与影讯排期一站查看</h1>
+      <p class="lead">从城东商圈到滨江新城，福禄影院把影讯排期、在线选座购票、激光巨幕厅体验和会员权益放在同一个入口。今天想看什么、几点开场、哪个厅视野更好，查一遍就清楚。</p>
+      <ul class="hero-tags">
+        <li>激光巨幕厅</li>
+        <li>杜比全景声</li>
+        <li>儿童友好场</li>
+        <li>无障碍观影</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#hot">查看今日热映</a>
+        <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+      </div>
+    </div>
+    <div class="hero-facts">
+      <div class="fact"><b>48</b><span>块银幕同步运营</span></div>
+      <div class="fact"><b>12</b><span>城商业综合体门店</span></div>
+      <div class="fact"><b>4K</b><span>激光放映主力厅型</span></div>
+      <div class="fact"><b>30</b><span>分钟内自助退改</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hot" aria-labelledby="hot-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">今日排期</span>
+      <h2 id="hot-title">福禄影院热映影片与影讯排期</h2>
+      <p>以下排期为福禄影院十二月上旬各门店集中放映的影片，支持按类型与关键词筛选，点击卡片即可进入在线选座购票流程。排期每日零点后同步更新，节假日场次会额外加场。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="chips" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+      </div>
+      <div class="search-box">
+        <label for="movieSearch" style="position:absolute;left:-9999px">搜索影片</label>
+        <input id="movieSearch" type="search" placeholder="搜索片名或厅型" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">正在展示全部 6 部在映影片</p>
+
+    <div class="grid" id="movieGrid">
+      <article class="card" data-cat="科幻" data-key="星轨回廊 激光巨幕 科幻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="福禄影院激光巨幕厅内景，星轨回廊首映场放映中" loading="lazy" width="800" height="500">
+          <span class="badge hot">热映</span>
+        </div>
+        <div class="card-body">
+          <h3>星轨回廊</h3>
+          <p class="meta">科幻 · 142 分钟 · 激光巨幕 2 号厅</p>
+          <p>一支深空测控队在环日轨道站值守最后一班岗，发现轨道上的时间标记集体提前了四十七秒。影片以真实的轨道力学与无线电静默为核心，大量画面在激光巨幕厅呈现更具纵深。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">1286</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧情" data-key="长街尽头 杜比全景声 剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="福禄影院影厅座椅与银幕，长街尽头杜比全景声版本放映现场" loading="lazy" width="800" height="500">
+          <span class="badge">新片</span>
+        </div>
+        <div class="card-body">
+          <h3>长街尽头</h3>
+          <p class="meta">剧情 · 118 分钟 · 杜比全景声 1 号厅</p>
+          <p>老城区改造前的最后一个夏天，修表匠与社区志愿者在一间临街铺子里记录街坊的旧照片。整部影片对白克制，声音设计以环境声为主，杜比全景声版本能捕捉到街巷里的细微层次。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">964</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="动画" data-key="云上小邮差 亲子 儿童友好场 动画">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="福禄影院亲子场放映厅，云上小邮差动画电影海报展示" loading="lazy" width="800" height="500">
+          <span class="badge">亲子场</span>
+        </div>
+        <div class="card-body">
+          <h3>云上小邮差</h3>
+          <p class="meta">动画 · 96 分钟 · 亲子厅 6 号厅</p>
+          <p>一名住在高空气象站的小邮差，负责把地面寄来的明信片按风向投递。福禄影院为这部影片设置了儿童友好场，灯光保留半场亮度、音量下调两格，入口处提供增高坐垫。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">742</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-key="第七次换乘 悬疑 末班场 悬疑">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="福禄影院末班场影厅通道灯光，第七次换乘悬疑片排期海报" loading="lazy" width="800" height="1080">
+          <span class="badge hot">高口碑</span>
+        </div>
+        <div class="card-body">
+          <h3>第七次换乘</h3>
+          <p class="meta">悬疑 · 127 分钟 · 特色小厅 9 号厅</p>
+          <p>一桩发生在环线地铁末班车上的失窃案，被拆成七个视角反复重述。影片节奏紧凑、线索密集，福禄影院提供「不散场」加映场，方便观众二刷核对细节。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">1532</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="科幻" data-key="盐湖信号 无障碍观影 字幕 科幻">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="福禄影院无障碍观影席与字幕屏，盐湖信号放映画面" loading="lazy" width="800" height="500">
+          <span class="badge">无障碍场</span>
+        </div>
+        <div class="card-body">
+          <h3>盐湖信号</h3>
+          <p class="meta">科幻 · 133 分钟 · 无障碍厅 4 号厅</p>
+          <p>一支地质勘探队在内陆盐湖底下接收到规律脉冲信号。该片在福禄影院无障碍厅每周三、周六固定放映，配备中文听障字幕与口述影像耳机，轮椅席位可直接推行就座。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">518</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="剧情" data-key="风向标 文艺 导赏场 剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="福禄影院文艺片导赏场，观众在厅内等候风向标开场" loading="lazy" width="800" height="500">
+          <span class="badge">导赏场</span>
+        </div>
+        <div class="card-body">
+          <h3>风向标</h3>
+          <p class="meta">剧情 · 104 分钟 · 特色小厅 7 号厅</p>
+          <p>气象站退休观测员与返乡村医在台风季共同完成一份中断多年的观测记录。福禄影院为该片安排映后导赏，由影评人带领观众拆解长镜头调度与方言台词的取舍。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" aria-pressed="false"><span class="ico">♡</span><span class="num">689</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false"><span class="ico">☆</span><span class="txt">收藏</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState">没有找到匹配的影片，试试「科幻」「动画」或直接清空关键词。</div>
+  </div>
+</section>
+
+<section id="halls" aria-labelledby="halls-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">影厅技术</span>
+      <h2 id="halls-title">福禄影院主打影厅与观影设备</h2>
+      <p>影厅的差异往往决定了同一部影片的观感上限。福禄影院按照放映制式与声场规格将影厅分为四类，购票时可在选座页直接看到厅型标签与最佳观影区提示。</p>
+    </div>
+    <div class="halls">
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="福禄影院激光巨幕厅，宽幅银幕与环绕音箱阵列" loading="lazy" width="700" height="394">
+        <div class="hall-body">
+          <h3>激光巨幕厅</h3>
+          <p>银幕宽度约 24 米，4K 激光放映亮度高、色域稳，适合特效密集与宽画幅影片。</p>
+          <ul>
+            <li>高亮度 4K 激光放映机</li>
+            <li>银幕高度约 10.5 米</li>
+            <li>推荐座位：9 至 14 排中区</li>
+          </ul>
+        </div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="福禄影院杜比全景声厅内的天花板扬声器布局" loading="lazy" width="700" height="394">
+        <div class="hall-body">
+          <h3>杜比全景声厅</h3>
+          <p>顶部扬声器与环绕阵列共同构成三维声场，对白清晰度与低频控制都做了单独校准。</p>
+          <ul>
+            <li>三维声场定位更精确</li>
+            <li>座椅间距 1.35 米</li>
+            <li>适合剧情与音乐类影片</li>
+          </ul>
+        </div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="福禄影院亲子厅的暖色照明与低矮座椅区" loading="lazy" width="700" height="394">
+        <div class="hall-body">
+          <h3>亲子友好厅</h3>
+          <p>半场亮度、低音量、短预告，儿童座椅可加装增高垫，方便家庭出行观影。</p>
+          <ul>
+            <li>入口备增高坐垫</li>
+            <li>走廊地灯常亮</li>
+            <li>建议 6 岁以下由家长陪同</li>
+          </ul>
+        </div>
+      </article>
+      <article class="hall">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="福禄影院无障碍厅的轮椅席位与听障字幕屏" loading="lazy" width="700" height="394">
+        <div class="hall-body">
+          <h3>无障碍厅</h3>
+          <p>设置轮椅席位、口述影像耳机与听障字幕屏，服务台可提前预约陪同协助。</p>
+          <ul>
+            <li>轮椅席位可在线选座</li>
+            <li>口述影像耳机免费借用</li>
+            <li>固定无障碍放映日</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="strip-title">
+  <div class="wrap">
+    <h2 id="strip-title" style="position:absolute;left:-9999px">福禄影院运营数据概览</h2>
+    <div class="strip">
+      <div><b>1.8 万+</b><span>年度观影人次</span></div>
+      <div><b>97.6%</b><span>放映准点率</span></div>
+      <div><b>26</b><span>在售优惠套餐</span></div>
+      <div><b>4.8/5</b><span>观众满意度评分</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">影讯资讯</span>
+      <h2 id="news-title">福禄影院影讯与近期活动</h2>
+      <p>影片定档、制式版本、会员活动和门店升级，都会在这里同步给观众。资讯按发布时间排列，与排期页的数据保持同一口径。</p>
+    </div>
+    <div class="articles">
+      <article class="article">
+        <span class="date">2026-12-01</span>
+        <h3>《星轨回廊》激光巨幕厅加场</h3>
+        <p>因首映周末场次上座率持续走高，福禄影院滨江店 2 号厅自本周五起每晚加开 22:40 一场，同时增加 13:20 的午后场。加场后在线选座页面会同步显示余座，会员可提前 7 天购票。</p>
+      </article>
+      <article class="article">
+        <span class="date">2026-11-28</span>
+        <h3>亲子友好场本月新增三个时段</h3>
+        <p>福禄影院在城东、滨江、新城的亲子厅各增加一场周末上午场，时间统一为 10:15。场内音量下调两格，预告片缩短到两分钟，避免儿童在场内等待过久。</p>
+      </article>
+      <article class="article">
+        <span class="date">2026-11-24</span>
+        <h3>无障碍厅完成口述影像系统升级</h3>
+        <p>福禄影院无障碍厅完成新一轮设备更新，新增四组口述影像无线耳机通道，并对字幕屏亮度做了分区调整。轮椅席位在线选座功能同步上线，出行前即可确认位置。</p>
+      </article>
+      <article class="article">
+        <span class="date">2026-11-20</span>
+        <h3>冬季观影套餐上线，含热饮兑换</h3>
+        <p>冬季套餐包含两张任意场次影票与一杯热饮兑换券，适用于工作日下午与夜间场次。套餐在会员中心领取后自动绑定账号，使用时无需再扫码核销。</p>
+      </article>
+      <article class="article">
+        <span class="date">2026-11-16</span>
+        <h3>《长街尽头》杜比全景声版加映导赏场</h3>
+        <p>导赏场安排在每周六 19:30，放映前十分钟由工作人员介绍声场设计与录音师的工作方式。导赏环节不占用影片正片时间，座位数量与普通场次一致。</p>
+      </article>
+      <article class="article">
+        <span class="date">2026-11-12</span>
+        <h3>退改新规：开场前 30 分钟内可自助办理</h3>
+        <p>福禄影院调整退改规则，开场前三十分钟内仍可自助办理改签或退票，改签仅限同一影片同一天的其他场次。已入场或已取票的订单不再支持退改。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="member" aria-labelledby="member-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">会员权益</span>
+      <h2 id="member-title">福禄影院会员卡与购票优惠</h2>
+      <p>会员体系的重点不是折扣本身，而是购票节奏、选座优先权和跨门店通用。以下是当前在售的三档会员方案，权益在线上购票时自动生效。</p>
+    </div>
+    <div class="member">
+      <div class="plan">
+        <h3>轻享卡</h3>
+        <p class="price">59<small> 元 / 季</small></p>
+        <ul>
+          <li>影票 9 折，不含餐饮</li>
+          <li>提前 3 天购票</li>
+          <li>生日当月赠券一张</li>
+          <li>支持线上自助改签</li>
+        </ul>
+        <button class="btn btn-ghost" type="button" data-plan="轻享卡">了解轻享卡</button>
+      </div>
+      <div class="plan featured">
+        <h3>福卡年卡</h3>
+        <p class="price">399<small> 元 / 年</small></p>
+        <ul>
+          <li>影票 8 折，餐饮 9 折</li>
+          <li>提前 7 天购票与选座优先</li>
+          <li>每月两张免费升厅券</li>
+          <li>激光巨幕厅优先开放</li>
+        </ul>
+        <button class="btn btn-accent" type="button" data-plan="福卡年卡">了解福卡年卡</button>
+      </div>
+      <div class="plan">
+        <h3>家庭套卡</h3>
+        <p class="price">699<small> 元 / 年</small></p>
+        <ul>
+          <li>两名成人加一名儿童通用</li>
+          <li>亲子厅固定折扣</li>
+          <li>儿童餐 8 折</li>
+          <li>可转让三次观影额度</li>
+        </ul>
+        <button class="btn btn-ghost" type="button" data-plan="家庭套卡">了解家庭套卡</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">观影指南</span>
+      <h2 id="guide-title">福禄影院在线选座与观影须知</h2>
+      <p>第一次在福禄影院购票的观众，按下面的顺序操作即可完成选座。指南部分同时整理了退改规则、停车与入场时间的实用信息。</p>
+    </div>
+    <div class="articles">
+      <article class="article">
+        <span class="date">选座步骤</span>
+        <h3>三步完成在线选座购票</h3>
+        <p>先在影讯排期页确认影片、日期与厅型，再进入场次详情页查看余座分布；系统会把最佳观影区以浅色标出，中区偏后的位置通常兼顾画面与声场。确认座位后提交订单，支付成功即锁定，取票码会同步发送到账号消息中心。整个过程不需要提前到店，开场前十五分钟到达即可。</p>
+      </article>
+      <article class="article">
+        <span class="date">退改说明</span>
+        <h3>改签与退票的适用边界</h3>
+        <p>福禄影院支持开场前三十分钟内自助改签或退票，改签范围限定为同一影片同一天的其他场次。特殊制式场次如导赏场、无障碍场，因座位配置不同，改签时可能需要补差或重新选座。已取票、已入场以及使用优惠券支付的订单，退改前请在订单页确认可退回的金额。</p>
+      </article>
+      <article class="article">
+        <span class="date">入场提示</span>
+        <h3>到达时间与携带物品</h3>
+        <p>建议在开场前十五分钟完成取票与入场，激光巨幕厅与杜比全景声厅在开场前会播放声场测试片段，提前入座能更好感受音量分布。外带食品中，气味浓烈的熟食与酒精饮品不带入影厅；需要热饮的观众可在卖品区兑换，影厅内设置杯架。</p>
+      </article>
+      <article class="article">
+        <span class="date">停车与交通</span>
+        <h3>门店交通与停车优惠</h3>
+        <p>福禄影院门店均设于商业综合体内，地铁出站至影厅入口步行约三到五分钟。地下停车场凭当日影票可在服务台换取两小时停车券，节假日高峰期建议提前一小时到达。带儿童与轮椅出行的观众可从商场无障碍电梯直达影厅层。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faq-title">福禄影院购票常见问题解答</h2>
+      <p>以下问题来自服务台与线上客服的高频咨询，内容与当前排期规则保持一致。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>在线选座后多久必须付款？</summary>
+        <p>座位锁定后保留十分钟，超时未支付会自动释放给其他观众。若支付过程中网络中断，可在订单页继续完成付款，不必重新选座，但需在保留时间内操作。</p>
+      </details>
+      <details>
+        <summary>激光巨幕厅和杜比全景声厅怎么选？</summary>
+        <p>看重画面尺寸与亮度的观众优先选择激光巨幕厅，宽画幅影片优势更明显；看重声音层次与对白清晰度的观众建议选择杜比全景声厅，剧情片与音乐类影片体验更完整。</p>
+      </details>
+      <details>
+        <summary>儿童可以单独入场吗？</summary>
+        <p>身高不足一米三的儿童需由成人陪同，亲子友好场建议六岁以下由家长全程陪同。儿童票与成人票分开计价，选座页会显示可售的儿童座位。</p>
+      </details>
+      <details>
+        <summary>会员卡可以在其他门店使用吗？</summary>
+        <p>可以。福禄影院会员权益在所有直营门店通用，包括激光巨幕厅、亲子厅与无障碍厅。部分特惠场次不参与折扣，具体以场次详情页标注为准。</p>
+      </details>
+      <details>
+        <summary>如何预约无障碍席位？</summary>
+        <p>在选座页切换至无障碍厅即可选择轮椅席位，也可以联系门店服务台预约。口述影像耳机与听障字幕屏在入场时向工作人员说明需求后领取。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="cta-title">今晚的场次，现在就能选好位置</h2>
+        <p>打开福禄影院影讯排期页，按影片、日期与厅型筛选，确认场次后直接在线选座购票。需要协助的观众可联系门店值班经理，或通过页面下方反馈入口留言。</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn" href="#hot">立即选座</a>
+        <button class="btn btn-ghost" type="button" id="openReport">反馈建议</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>福禄影院</h4>
+        <p style="font-size:.9rem">福禄影院是覆盖多城的连锁影院品牌，主营电影放映、在线选座购票、会员服务与特殊制式影厅运营。品牌以清晰排期、稳定放映与友好服务为核心标准。</p>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul>
+          <li><a href="#hot">热映排期</a></li>
+          <li><a href="#halls">影厅技术</a></li>
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">影讯资讯</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><button type="button" class="fbtn" id="copyLink" style="border:0;background:none;color:#c7d5e8;padding:0;font:inherit;cursor:pointer">复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与到访</h4>
+        <ul>
+          <li>服务热线：400-880-1926</li>
+          <li>值班时间：09:00 至 23:30</li>
+          <li>门店地址：滨江新城星河广场 4 层</li>
+          <li>无障碍协助：门店服务台预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 福禄影院 · 保留所有权利</span>
+      <span>影讯排期与票价以场次详情页为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="closeReport" aria-label="关闭弹窗">×</button>
+    <h3 id="reportTitle">反馈建议</h3>
+    <p>影厅体验、排期建议或页面信息有误，都可以在这里告诉我们，工作日内会通过留言方式回复。</p>
+    <form id="reportForm">
+      <label class="field"><span>称呼</span><input type="text" name="name" placeholder="请输入称呼" required></label>
+      <label class="field"><span>联系方式</span><input type="text" name="contact" placeholder="手机或邮箱" required></label>
+      <label class="field"><span>反馈内容</span><textarea name="msg" rows="4" placeholder="请描述具体门店、场次或问题" required></textarea></label>
+      <button class="btn" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="closePlan" aria-label="关闭弹窗">×</button>
+    <h3 id="planTitle">会员方案说明</h3>
+    <p id="planText">会员卡在门店与线上通用，权益在购票时自动生效。</p>
+    <button class="btn" type="button" id="planConfirm">知道了</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth < 900) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+
+  /* 影片筛选与搜索 */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var qOk = !q || key.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+    resultNote.textContent = shown === 0
+      ? '当前筛选条件下没有匹配影片'
+      : '正在展示 ' + shown + ' 部匹配影片' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      currentCat = chip.getAttribute('data-cat');
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') applyFilter(); });
+
+  /* 点赞数变化 */
+  grid.addEventListener('click', function (e) {
+    var like = e.target.closest('.like-btn');
+    if (like) {
+      var numEl = like.querySelector('.num');
+      var ico = like.querySelector('.ico');
+      var base = parseInt(numEl.textContent, 10);
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base - 1;
+      ico.textContent = on ? '♥' : '♡';
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if (fav) {
+      var txt = fav.querySelector('.txt');
+      var ico2 = fav.querySelector('.ico');
+      var onFav = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', onFav ? 'true' : 'false');
+      txt.textContent = onFav ? '已收藏' : '收藏';
+      ico2.textContent = onFav ? '★' : '☆';
+      toast(onFav ? '已加入收藏，可在会员中心查看' : '已取消收藏');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { toast('本页链接已复制'); }, function () { toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('本页链接已复制'); } catch (err) { toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  var openReport = document.getElementById('openReport');
+  var closeReport = document.getElementById('closeReport');
+  function openModal(m) { m.classList.add('open'); }
+  function closeModal(m) { m.classList.remove('open'); }
+  openReport.addEventListener('click', function () { openModal(reportModal); });
+  closeReport.addEventListener('click', function () { closeModal(reportModal); });
+  reportModal.addEventListener('click', function (e) { if (e.target === reportModal) closeModal(reportModal); });
+  document.getElementById('reportForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    closeModal(reportModal);
+    this.reset();
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  /* 会员方案弹窗 */
+  var planModal = document.getElementById('planModal');
+  var planText = document.getElementById('planText');
+  var planDesc = {
+    '轻享卡': '轻享卡为季度卡，影票九折，提前三天购票，生日当月发放一张赠券，支持线上自助改签。适合每月观影一至两次的观众。',
+    '福卡年卡': '福卡年卡为年度卡，影票八折、餐饮九折，可提前七天锁座，每月提供两张免费升厅券，激光巨幕厅场次优先开放。',
+    '家庭套卡': '家庭套卡覆盖两名成人与一名儿童，亲子厅固定折扣，儿童餐八折，观影额度可在家庭成员之间转让三次，适合周末家庭出行。'
+  };
+  document.querySelectorAll('[data-plan]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var name = btn.getAttribute('data-plan');
+      document.getElementById('planTitle').textContent = name + ' 权益说明';
+      planText.textContent = planDesc[name] || '权益以会员中心页面为准。';
+      openModal(planModal);
+    });
+  });
+  document.getElementById('closePlan').addEventListener('click', function () { closeModal(planModal); });
+  document.getElementById('planConfirm').addEventListener('click', function () { closeModal(planModal); });
+  planModal.addEventListener('click', function (e) { if (e.target === planModal) closeModal(planModal); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { closeModal(reportModal); closeModal(planModal); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "福禄影院",
+  "alternateName": "福禄影院影城",
+  "description": "福禄影院是覆盖多城的连锁影院品牌，提供影讯排期、在线选座购票、激光巨幕厅与杜比全景声厅观影服务。",
+  "url": "https://www.fulu-cinema.example/",
+  "telephone": "400-880-1926",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "星河广场 4 层",
+    "addressLocality": "滨江新城",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:00-23:30",
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "激光巨幕厅", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "杜比全景声厅", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "无障碍观影服务", "value": true }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "bestRating": "5",
+    "ratingCount": "1864"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "福禄影院",
+  "url": "https://www.fulu-cinema.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fulu-cinema.example/#hot?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
